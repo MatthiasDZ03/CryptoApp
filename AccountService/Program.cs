@@ -18,7 +18,20 @@ builder.Services.AddDbContext<AccountDbContext>(options =>
 // -------- Infrastruktur (Matthias) ----------
 builder.Services.Configure<MarketSettings>(builder.Configuration.GetSection("Market"));
 builder.Services.Configure<ApiKeySettings>(builder.Configuration.GetSection("ApiKey"));
-builder.Services.AddSingleton<IPriceService, SimulatedPriceService>();
+
+if (builder.Configuration["Market:Provider"] == "CoinGecko")
+{
+    builder.Services.AddHttpClient<IPriceService, CoinGeckoPriceService>(client =>
+    {
+        client.BaseAddress = new Uri(builder.Configuration["Market:CoinGeckoBaseUrl"]!);
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("CryptoApp/1.0");
+    });
+}
+else
+{
+    builder.Services.AddSingleton<IPriceService, SimulatedPriceService>();
+}
+
 
 
 var app = builder.Build();
