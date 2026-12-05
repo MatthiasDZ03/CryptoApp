@@ -18,6 +18,7 @@ builder.Services.AddDbContext<AccountDbContext>(options =>
 // -------- Infrastruktur (Matthias) ----------
 builder.Services.Configure<MarketSettings>(builder.Configuration.GetSection("Market"));
 builder.Services.Configure<ApiKeySettings>(builder.Configuration.GetSection("ApiKey"));
+builder.Services.AddSingleton<IPriceService, SimulatedPriceService>();
 
 
 var app = builder.Build();
