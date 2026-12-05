@@ -3,6 +3,7 @@ using AccountService.Dtos;
 using AccountService.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using AccountService.Auth;
 
 namespace AccountService.Controllers;
 
@@ -135,6 +136,7 @@ public class AccountsController : ControllerBase
 
     // POST /api/v1/accounts/{id}/deposit
     [HttpPost("{id:guid}/deposit")]
+    [ApiKey] // <-- API-Key Authentifizierung
     public async Task<ActionResult<Account>> Deposit(Guid id, AmountRequest request)
     {
         var account = await _db.Accounts.FindAsync(id);
@@ -156,6 +158,7 @@ public class AccountsController : ControllerBase
 
     // POST /api/v1/accounts/{id}/withdraw
     [HttpPost("{id:guid}/withdraw")]
+    [ApiKey] // <-- API-Key Authentifizierung
     public async Task<ActionResult<Account>> Withdraw(Guid id, AmountRequest request)
     {
         var account = await _db.Accounts.FindAsync(id);
