@@ -5,7 +5,7 @@ import requests
 
 BASE_URL = "http://localhost:5219"
 API_KEY = "campus02-dev-key"
-USE_MOCK = True  # auf False stellen, sobald die echte API läuft
+USE_MOCK = False  # auf False stellen, sobald die echte API läuft
 
 
 class ApiError(Exception):
