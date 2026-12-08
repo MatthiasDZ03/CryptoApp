@@ -25,7 +25,7 @@ CryptoProjekt/
 ## Voraussetzungen
 
 - [.NET SDK 10](https://dotnet.microsoft.com/download)
-- Python ≥ 3.11 und [uv](https://docs.astral.sh/uv/) (für den Client)
+- Python ≥ 3.11
 
 ## Starten
 
@@ -36,7 +36,7 @@ cd AccountService
 dotnet run --launch-profile http
 ```
 
-Swagger UI: <http://localhost:5219/swagger>. Beim Start werden drei Testkonten angelegt (z. B. `11111111-1111-1111-1111-111111111111`).
+Swagger UI: <http://localhost:5219/swagger>. Beim Start werden drei Testkonten angelegt
 
 **Client** (Terminal 2):
 
