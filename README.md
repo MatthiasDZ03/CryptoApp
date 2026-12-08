@@ -71,7 +71,7 @@ Client: <http://localhost:8501>
 
 | Name | Aufgabenbereich |
 |---|---|
-| Mo | API-Kern: Controller, CRUD, Validierung, Routing |
-| Matthias | Infrastruktur: Dependency Injection, appsettings, API-Key |
-| Jaasim | DDD, Client (Streamlit), OpenAPI |
-| Love | Theorie (IDL/WSDL/OpenAPI, Routing, API-Key vs. OpenID), Präsentation, Aufwand |
+| Moritz Klamminger | API-Kern: Controller, CRUD, Validierung, Routing |
+| Matthias Draxler-Zenz | Infrastruktur: Dependency Injection, appsettings, API-Key |
+| Mohamed Mohideen Packeer Jaasim | DDD, Client (Streamlit), OpenAPI |
+| Sidhu Lovepreet | Theorie (IDL/WSDL/OpenAPI, Routing, API-Key vs. OpenID) |
