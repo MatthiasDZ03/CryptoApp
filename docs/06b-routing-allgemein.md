@@ -4,7 +4,7 @@
 Routing ordnet eine eingehende HTTP-Anfrage dem zuständigen Endpunkt zu. Dabei werden insbesondere URL-Pfad und HTTP-Methode berücksichtigt. Beispielsweise soll `GET /api/v1/accounts/3fa85f64-5717-4562-b3fc-2c963f66afa6` im AccountService die zuständige Methode zum Lesen eines Kontos aufrufen.
 
 ## 2. Endpoint Routing in ASP.NET Core
-Eine Anfrage durchläuft die Middleware-Pipeline, also eine Reihe von Verarbeitungsschritten. Das Endpoint Routing ermittelt anhand der registrierten Routen den passenden Endpunkt. `UseRouting()` übernimmt die Routenauswahl; anschließend können weitere Middleware-Schritte folgen, bevor der Endpunkt ausgeführt wird. Bei modernen ASP.NET-Core-Anwendungen kann die Routing-Middleware automatisch eingebunden werden. `app.MapControllers()` registriert die attributbasierten Controller-Endpunkte und ist laut Projektanleitung für unseren AccountService vorgesehen.
+Eine Anfrage durchläuft die Middleware-Pipeline, also eine Reihe von Verarbeitungsschritten. Das Endpoint Routing ermittelt anhand der registrierten Routen den passenden Endpunkt. `UseRouting()` übernimmt die Routenauswahl; anschließend können weitere Middleware-Schritte folgen, bevor der Endpunkt ausgeführt wird. Bei modernen ASP.NET-Core-Anwendungen kann die Routing-Middleware automatisch eingebunden werden. `app.MapControllers()` registriert die attributbasierten Controller-Endpunkte; unser AccountService verwendet genau das.
 
 ## 3. Conventional Routing
 Beim Conventional Routing wird ein gemeinsames Routenmuster zentral definiert, etwa in `Program.cs`:
@@ -18,16 +18,18 @@ app.MapControllerRoute(
 Das Muster bestimmt Controller und Action (zuständige Methode) anhand der URL. Diese Variante ist typisch für MVC-Webseiten (Model-View-Controller).
 
 ## 4. Attribute Routing
-Beim Attribute Routing werden Pfade direkt am Controller oder an seinen Methoden angegeben. Diese Variante ist typisch für Web-APIs und für unseren AccountService vorgesehen. Beispiel passend zum API-Vertrag:
+Beim Attribute Routing werden Pfade direkt am Controller oder an seinen Methoden angegeben. Diese Variante ist typisch für Web-APIs und wird in unserem AccountService verwendet. Ausschnitt aus unserem `AccountsController`:
 
 ```csharp
-[Route("api/v1/[controller]")]
-// Am AccountsController
-[HttpGet("{id:guid}")]
-// An der Methode zum Lesen eines Kontos
+[Route("api/v1/accounts")]
+public class AccountsController : ControllerBase
+{
+    [HttpGet("{id:guid}")]
+    public async Task<ActionResult<Account>> GetById(Guid id) { … }
+}
 ```
 
-Der Controller-Präfix wird mit dem Methodenpfad kombiniert. Das Ergebnis ist `GET /api/v1/accounts/{id}`. Die GUID-Einschränkung sorgt dafür, dass der Platzhalter nur passende Konto-IDs akzeptiert. Die beiden Attribute stehen im tatsächlichen Code an unterschiedlichen Stellen.
+Der Controller-Präfix wird mit dem Methodenpfad kombiniert. Das Ergebnis ist `GET /api/v1/accounts/{id}`. Die GUID-Einschränkung sorgt dafür, dass der Platzhalter nur passende Konto-IDs akzeptiert.
 
 ## 5. Route-Templates
 Ein Route-Template ist ein Muster für einen URL-Pfad.
@@ -57,7 +59,7 @@ Constraints sind Bedingungen für Routenparameter. Ein nicht passender Parameter
 | `min(n)` / `max(n)` / `range(a,b)` | `{alter:range(18,120)}` | Zahlenbereich |
 | `regex(...)` | `{code:regex(^[A-Z]+$)}` | Regulärer Ausdruck |
 
-Für unser Projekt sind laut Anleitung `guid` für Konto-IDs und `alpha` für Coin-Symbole vorgesehen. Constraints ersetzen keine fachliche Validierung: Ob ein Konto existiert oder ein Coin unterstützt wird, muss separat geprüft werden.
+In unserem Projekt verwenden wir `guid` für Konto-IDs und `alpha` für Coin-Symbole. Constraints ersetzen keine fachliche Validierung: Ob ein Konto existiert oder ein Coin unterstützt wird, muss separat geprüft werden.
 
 ## 7. Reihenfolge und Vorrang
 Bei gleichem Routing-Vorrang sind spezifische Muster allgemeiner gehaltenen vorzuziehen. Beispielsweise ist `/accounts/new` spezifischer als `/accounts/{id}`; ein Parameter mit Constraint ist spezifischer als einer ohne Constraint. Ein expliziter Order-Wert kann die Priorität beeinflussen. Gleichwertige passende Endpunkte können zu einer Mehrdeutigkeit führen.
@@ -72,7 +74,7 @@ Ein 404 kann auch von einer korrekt ausgewählten Methode zurückgegeben werden,
 Minimal APIs ermöglichen die direkte Definition eines Endpunkts ohne Controller, beispielsweise `app.MapGet("/hello", () => "Hi");` in `Program.cs`.
 
 ## 10. Routing in einer Microservice-Architektur
-In einer Microservice-Architektur werden fachliche Aufgaben auf eigenständige Services verteilt (Fowler und Lewis). Ein API-Gateway kann als gemeinsamer Einstiegspunkt Anfragen an den zuständigen Service weiterleiten, beispielsweise `/accounts/*` an den AccountService und `/trades/*` an den Trading Service. Das ist ein mögliches Architekturkonzept für unsere drei beschriebenen Services Account, Market Data und Trading. Ein implementiertes Gateway wird damit nicht behauptet; laut Aufgabenanleitung ist nur der AccountService implementiert.
+In einer Microservice-Architektur werden fachliche Aufgaben auf eigenständige Services verteilt (Fowler und Lewis). Ein API-Gateway kann als gemeinsamer Einstiegspunkt Anfragen an den zuständigen Service weiterleiten, beispielsweise `/accounts/*` an den AccountService und `/trades/*` an den Trading Service. Das wäre ein mögliches Konzept für unsere drei beschriebenen Services Account, Market Data und Trading. Ein API-Gateway haben wir nicht umgesetzt, da nur der AccountService implementiert ist.
 
 Unsere konkreten Routen und die Nicht-Standard-Route `/kaufkraft/{symbol}/{accountId}` werden in [06-routing.md](06-routing.md) beschrieben.
 
