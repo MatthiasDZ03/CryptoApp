@@ -1,9 +1,8 @@
 # Routing im AccountService
 
-Den allgemeinen Teil (Was ist Routing, Conventional vs. Attribute Routing,
-Route-Templates, Constraints, 404/405) beschreibt Love in
-[06b-routing-allgemein.md](06b-routing-allgemein.md). Dieses Dokument enthält nur
-die Routen unseres Services.
+Grundlagen zum Routing (Conventional und Attribute Routing, Route-Templates,
+Constraints) sind in [06b-routing-allgemein.md](06b-routing-allgemein.md) beschrieben.
+Dieses Dokument zeigt die konkreten Routen unseres AccountService.
 
 ## 1. Unsere Routing-Tabelle
 
