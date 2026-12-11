@@ -46,7 +46,7 @@ Die zentrale Ressource ist das Konto (`Account`). Jedes Konto hat eine eindeutig
 | 409 Conflict | E-Mail schon vergeben, oder Löschen eines Kontos mit Guthaben |
 | 422 Unprocessable Entity | Konto nicht aktiv oder zu wenig Guthaben |
 
-Die Eingabe ist formal gültig, aber der Zustand der Ressource erlaubt die Aktion nicht.
+Bei 422 ist die Eingabe formal gültig, aber der Zustand der Ressource erlaubt die Aktion nicht.
 Das ist der Unterschied zwischen **400** (Anfrage fehlerhaft) und **422** (Anfrage
 verständlich, fachlich abgelehnt).
 

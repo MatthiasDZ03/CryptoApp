@@ -5,7 +5,7 @@ Route-Templates, Constraints, 404/405) beschreibt Love in
 [06b-routing-allgemein.md](06b-routing-allgemein.md). Dieses Dokument enthält nur
 die Routen unseres Services.
 
-## 5. Unsere Routing-Tabelle
+## 1. Unsere Routing-Tabelle
 
 Wir nutzen **Attribute Routing**: Der `AccountsController` trägt
 `[Route("api/v1/accounts")]`, die einzelnen Methoden ergänzen ihr Template
@@ -33,7 +33,7 @@ Bedeutung der Statuscodes:
 - **409**: E-Mail bereits vergeben, oder Löschen eines Kontos mit Guthaben
 - **422**: Konto nicht aktiv oder zu wenig Guthaben
 
-## 6. Nicht-Standard-Route: Kaufkraft
+## 2. Nicht-Standard-Route: Kaufkraft
 
 `GET /kaufkraft/{symbol}/{accountId}`
 
@@ -62,9 +62,9 @@ Konto mit seinem Guthaben aktuell leisten?"*
 {
   "accountId": "11111111-1111-1111-1111-111111111111",
   "symbol": "BTC",
-  "priceEur": 60000,
+  "priceEur": 95000,
   "balanceEur": 10000,
-  "quantity": 0.16666667
+  "quantity": 0.10526316
 }
 ```
 
