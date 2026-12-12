@@ -1,0 +1,62 @@
+# Aufgabe 9 – Team und Aufwand
+
+## Aufgabenbereiche
+
+| Name | Aufgabenbereich | Aufgaben | Ergebnisse im Repo |
+|---|---|---|---|
+| Moritz Klamminger | API-Kern: Datenmodell, DTOs mit Validierung, Datenbank (EF Core InMemory), Controller mit CRUD, Ein- und Auszahlung, Kaufkraft-Route, Seed-Daten | 2, 6 | `Models/`, `Dtos/`, `Data/`, `Controller/AccountsController.cs`, `docs/02-rest.md`, `docs/06-routing.md` |
+| Matthias Draxler-Zenz | Infrastruktur: Projektaufsetzung, Price Service per Dependency Injection (Simulation und CoinGecko), appsettings.json, API-Key-Absicherung; Zusammenführen der Teile, Anbindung des Clients an die API, README | 4, 7, 8 | `Services/`, `Settings/`, `Auth/`, `appsettings.json`, `Program.cs` (Infrastruktur), `docs/04-dependency-injection.md`, `docs/07-appsettings.md`, `docs/08-apikey-openid.md` |
+| Mohamed Mohideen Packeer Jaasim | Domain Driven Design (3 Services, Context Map), Client-Applikation (Python, Streamlit), Beschreibung der OpenAPI-Spec | 1, 3, 5 | `docs/01-services-ddd.md`, `CryptoClient/`, `docs/03-openapi.md`, `docs/openapi.json` |
+| Sidhu Lovepreet | Theorie: IDL/WSDL/OpenAPI, Routing im Allgemeinen, API-Key im Vergleich zu OpenID; Aufwandsübersicht | 3, 6, 8, 9 | `docs/03b-idl-wsdl-openapi.md`, `docs/06b-routing-allgemein.md`, `docs/08b-apikey-openid.md`, `docs/09-team-aufwand.md` |
+
+## Aufwand pro Person
+
+Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschätzt.
+
+### Moritz Klamminger
+
+| Datum | Tätigkeit | Aufgabe | Stunden |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| **Summe** | | | |
+
+### Matthias Draxler-Zenz
+
+| Datum | Tätigkeit | Aufgabe | Stunden |
+|---|---|---|---|
+| 14.10.2026 | Projektplanung und Aufteilung, Projekt und Repo aufgesetzt, appsettings und Settings-Klassen, Price Service mit Simulation | 4, 7 | 4 |
+| 05.12.2026 | CoinGecko-Anbindung, Umschalten per appsettings, API-Key-Attribut, Ein- und Auszahlung abgesichert, getestet | 4, 7, 8 | 3 |
+| 08.12.2026 | Kaufkraft-Route und Client zusammengeführt, Client auf echte API umgestellt, Seed-Daten korrigiert, README | 5, 6 | 2,5 |
+| 11.12.2026 | Dokumentation (DI, appsettings, API-Key), Doku von Teammitgliedern überarbeitet, Einarbeitung für die Präsentation | 4, 7, 8 | 4 |
+| 12.12.2026 | Pull Requests geprüft und zusammengeführt, Abgleich mit der Angabe | 9 | 1 |
+| **Summe** | | | **14,5** |
+
+### Mohamed Mohideen Packeer Jaasim
+
+| Datum | Tätigkeit | Aufgabe | Stunden |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| **Summe** | | | |
+
+### Sidhu Lovepreet
+
+| Datum | Tätigkeit | Aufgabe | Stunden |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| **Summe** | | | |
+
+## Gesamt
+
+| Name | Stunden |
+|---|---|
+| Moritz Klamminger | |
+| Matthias Draxler-Zenz | 14,5 |
+| Mohamed Mohideen Packeer Jaasim | |
+| Sidhu Lovepreet | |
+| **Gesamt** | |
