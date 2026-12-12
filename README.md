@@ -65,7 +65,7 @@ Client: <http://localhost:8501>
 | 6 – Routing | [06-routing.md](docs/06-routing.md), [06b-routing-allgemein.md](docs/06b-routing-allgemein.md) |
 | 7 – appsettings.json | [07-appsettings.md](docs/07-appsettings.md) |
 | 8 – API-Key & OpenID | [08-apikey-openid.md](docs/08-apikey-openid.md), [08b-apikey-openid.md](docs/08b-apikey-openid.md) |
-| 9 – Team & Aufwand | [09-team-aufwand.md](docs/09-team-aufwand.md), [Präsentation](docs/praesentation.pdf) |
+| 9 – Team & Aufwand | [09-team-aufwand.md](docs/09-team-aufwand.md) |
 
 ## Team
 
