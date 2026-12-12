@@ -29,7 +29,7 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 | 14.10.2026 | Projektplanung und Aufteilung, Projekt und Repo aufgesetzt, appsettings und Settings-Klassen, Price Service mit Simulation | 4, 7 | 4 |
 | 05.12.2026 | CoinGecko-Anbindung, Umschalten per appsettings, API-Key-Attribut, Ein- und Auszahlung abgesichert, getestet | 4, 7, 8 | 3 |
 | 08.12.2026 | Kaufkraft-Route und Client zusammengeführt, Client auf echte API umgestellt, Seed-Daten korrigiert, README | 5, 6 | 2,5 |
-| 11.12.2026 | Dokumentation (DI, appsettings, API-Key), Doku von Teammitgliedern überarbeitet, Einarbeitung für die Präsentation | 4, 7, 8 | 4 |
+| 11.12.2026 | Dokumentation (DI, appsettings, API-Key), Doku überarbeitet, Einarbeitung für die Präsentation | 4, 7, 8 | 4 |
 | 12.12.2026 | Pull Requests geprüft und zusammengeführt, Abgleich mit der Angabe | 9 | 1 |
 | **Summe** | | | **14,5** |
 
