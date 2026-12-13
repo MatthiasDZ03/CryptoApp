@@ -37,10 +37,12 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 
 | Datum | Tätigkeit | Aufgabe | Stunden |
 |---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
-| **Summe** | | | |
+| 14.10.2026 | Angabe lesen, DDD-Konzept (3 Services, Context Map, Datenmodell, Validierung), in docs/ ablegen | 1 | 1,5 |
+| 14.10.2026 | Streamlit-Client: Projekt-Setup, API-Modul mit Mock, 4 Seiten, Test | 5 | 2,5 |
+| 11.12.2026 | OpenAPI-Spec erzeugen, 03-openapi.md schreiben, PR | 3 | 1,5 |
+| 11.12.2026 | Team-Call, Abstimmung der kleinen Aufgaben | 9 | 0,5 |
+| 12.2026 | Präsentation: Folie 4 und Demo-Probe | 9 | 1 |
+| **Summe** | | | **7** |
 
 ### Sidhu Lovepreet
 
