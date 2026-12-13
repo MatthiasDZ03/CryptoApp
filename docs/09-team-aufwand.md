@@ -60,8 +60,8 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 
 | Name | Stunden |
 |---|---|
-| Moritz Klamminger | |
+| Moritz Klamminger | 12,5 |
 | Matthias Draxler-Zenz | 14,5 |
-| Mohamed Mohideen Packeer Jaasim | |
+| Mohamed Mohideen Packeer Jaasim | 7 |
 | Sidhu Lovepreet | |
 | **Gesamt** | |
