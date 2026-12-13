@@ -17,10 +17,13 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 
 | Datum | Tätigkeit | Aufgabe | Stunden |
 |---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
-| **Summe** | | | |
+| 14.10.2026 | Angabe gelesen, Datenmodell Account, AccountDbContext (EF Core InMemory), Request-Klassen mit Validierung | 2 | 3,5 |
+|15.10.2026 | AccountsController: CRUD, Mindestalter 18, E-Mail eindeutig, Löschen nur bei Guthaben 0, in Swagger getestet | 2 | 2,5 |
+| 29.11.2026| Einzahlen und Auszahlen (Statuscodes 404 und 422), Zusammenspiel mit dem API-Key von Matthias | 2 | 1 |
+| 7.12.2026| Kaufkraft-Route: Constraints, Anbindung an IPriceService, BuyingPowerResponse, Branch und Test | 6 | 2 |
+| 9.12.2026 | Seed-Daten (3 Testkonten), alle Routen in Swagger getestet, Trade-Route ausprobiert und wieder entfernt (gehört zum Trading Service), Branches aufgeräumt | 2, 6 | 1,5 |
+| 11.12.2026 |docs/02-rest.md und docs/06-routing.md |2, 6 | 2 |
+| **Summe** | | | 12,5 |
 
 ### Matthias Draxler-Zenz
 
