@@ -50,11 +50,15 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 ### Sidhu Lovepreet
 
 | Datum | Tätigkeit | Aufgabe | Stunden |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
-| **Summe** | | | |
+|---|---|---|---:|
+| 06.12.2026 | Einarbeitung in die Projektaufgaben | – | 1,0 |
+| 07.12.2026 | Recherche und Vergleich von IDL, WSDL und OpenAPI | 3 | 2,0 |
+| 08.12.2026 | Theoretische Ausarbeitung zu Routing | – | 1,0 |
+| 09.12.2026 | Recherche zu API-Key und OpenID Connect | – | 1,0 |
+| 09.12.2026 | Dokumentation und GitHub-Commits | – | 1,0 |
+| 14.12.2026 | Erstellung der Präsentation und Diagramme | 9 | 3,0 |
+| 15.12.2026 | Zusammenführung und Überarbeitung der Gesamtpräsentation | 9 | 1,0 |
+| **Summe** | | | **10,5** |
 
 ## Gesamt
 
@@ -63,5 +67,5 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 | Moritz Klamminger | 12,5 |
 | Matthias Draxler-Zenz | 14,5 |
 | Mohamed Mohideen Packeer Jaasim | 7 |
-| Sidhu Lovepreet | |
-| **Gesamt** | |
+| Sidhu Lovepreet | 10|
+| **Gesamt** |34,5 |
