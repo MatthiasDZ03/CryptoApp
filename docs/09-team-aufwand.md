@@ -44,7 +44,7 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 | 14.10.2026 | Streamlit-Client: Projekt-Setup, API-Modul mit Mock, 4 Seiten, Test | 5 | 2,5 |
 | 11.12.2026 | OpenAPI-Spec erzeugen, 03-openapi.md schreiben, PR | 3 | 1,5 |
 | 11.12.2026 | Team-Call, Abstimmung der kleinen Aufgaben | 9 | 0,5 |
-| 12.2026 | Präsentation: Folie 4 und Demo-Probe | 9 | 1 |
+| 14.12.2026 | Präsentation: Folie 4 und Demo-Probe | 9 | 1 |
 | **Summe** | | | **7** |
 
 ### Sidhu Lovepreet
@@ -53,12 +53,12 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 |---|---|---|---:|
 | 06.12.2026 | Einarbeitung in die Projektaufgaben | – | 1,0 |
 | 07.12.2026 | Recherche und Vergleich von IDL, WSDL und OpenAPI | 3 | 2,0 |
-| 08.12.2026 | Theoretische Ausarbeitung zu Routing | – | 1,0 |
-| 09.12.2026 | Recherche zu API-Key und OpenID Connect | – | 1,0 |
+| 08.12.2026 | Theoretische Ausarbeitung zu Routing | 6 | 1,0 |
+| 09.12.2026 | Recherche zu API-Key und OpenID Connect | 8 | 1,0 |
 | 09.12.2026 | Dokumentation und GitHub-Commits | – | 1,0 |
 | 14.12.2026 | Erstellung der Präsentation und Diagramme | 9 | 3,0 |
 | 15.12.2026 | Zusammenführung und Überarbeitung der Gesamtpräsentation | 9 | 1,0 |
-| **Summe** | | | **10,5** |
+| **Summe** | | | **10** |
 
 ## Gesamt
 
@@ -68,4 +68,4 @@ Jedes Teammitglied trägt seine Zeiten selbst ein. Die Angaben sind grob geschä
 | Matthias Draxler-Zenz | 14,5 |
 | Mohamed Mohideen Packeer Jaasim | 7 |
 | Sidhu Lovepreet | 10|
-| **Gesamt** |34,5 |
+| **Gesamt** | **44** |
